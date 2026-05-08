@@ -1,0 +1,12 @@
+Info: ilivalidator-1.15.0-27cd81fb0d0ef2103e7afd673a7d00dd2053763f
+Info: ili2c-5.6.8-e6f7ab6dd5cdba29afc9b24866ecb98c057d82b2
+Info: iox-ili-1.24.4-8e966a086a72e7e2990a312b1229ee5878fd5994
+Info: java.version 17.0.18
+Info: User <ubuntu>
+Info: Start date 2026-05-06 15:54
+Info: maxMemory 227712 KB
+Info: dataFile </home/ubuntu/backend/resource/xtf_validation/uploads/2b395f3d-a9a4-4f33-90a0-dbab0a6e2df8_XTF_3_ESQUINAS.xtf>
+Info: pluginFolder </home/ubuntu/backend/resource/ilivalidator/plugins>
+Info: modeldir </home/ubuntu/backend/resource/model>
+Info: lookup model <Captura_Geo_V1_4> 2.3 in repository </home/ubuntu/backend/resource/model/>
+Error: Captura_Geo_V1_4: model(s) not found

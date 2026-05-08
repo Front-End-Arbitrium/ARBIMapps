@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><TRANSFER xmlns="http://www.interlis.ch/INTERLIS2.3">
+<HEADERSECTION SENDER="ilivalidator-1.15.0-27cd81fb0d0ef2103e7afd673a7d00dd2053763f" VERSION="2.3"><MODELS><MODEL NAME="IliVErrors" VERSION="2016-06-10" URI="mailto:ceis@localhost"></MODEL></MODELS></HEADERSECTION>
+<DATASECTION>
+<IliVErrors.ErrorLog BID="b1">
+<IliVErrors.ErrorLog.Error TID="o1"><Message>ilivalidator-1.15.0-27cd81fb0d0ef2103e7afd673a7d00dd2053763f</Message><Type>Info</Type><TechDetails>validate():  (Validator.java:181)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o2"><Message>ili2c-5.6.8-e6f7ab6dd5cdba29afc9b24866ecb98c057d82b2</Message><Type>Info</Type><TechDetails>validate():  (Validator.java:182)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o3"><Message>iox-ili-1.24.4-8e966a086a72e7e2990a312b1229ee5878fd5994</Message><Type>Info</Type><TechDetails>validate():  (Validator.java:183)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o4"><Message>java.version 17.0.18</Message><Type>Info</Type><TechDetails>validate():  (Validator.java:184)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o5"><Message>User &lt;ubuntu&gt;</Message><Type>Info</Type><TechDetails>validate():  (Validator.java:185)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o6"><Message>Start date 2026-05-06 15:54</Message><Type>Info</Type><TechDetails>validate():  (Validator.java:188)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o7"><Message>maxMemory 227712 KB</Message><Type>Info</Type><TechDetails>validate():  (Validator.java:189)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o8"><Message>dataFile &lt;/home/ubuntu/backend/resource/xtf_validation/uploads/2b395f3d-a9a4-4f33-90a0-dbab0a6e2df8_XTF_3_ESQUINAS.xtf&gt;</Message><Type>Info</Type><TechDetails>validate():  (Validator.java:193)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o9"><Message>pluginFolder &lt;/home/ubuntu/backend/resource/ilivalidator/plugins&gt;</Message><Type>Info</Type><TechDetails>validate():  (Validator.java:199)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o10"><Message>modeldir &lt;/home/ubuntu/backend/resource/model&gt;</Message><Type>Info</Type><TechDetails>createRepositoryManager():  (Validator.java:877)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o11"><Message>lookup model &lt;Captura_Geo_V1_4&gt; 2.3 in repository &lt;/home/ubuntu/backend/resource/model/&gt;</Message><Type>Info</Type><TechDetails>logRepositoryScan():  (ModelFinder.java:26)</TechDetails></IliVErrors.ErrorLog.Error>
+<IliVErrors.ErrorLog.Error TID="o12"><Message>Captura_Geo_V1_4: model(s) not found</Message><Type>Error</Type><TechDetails>Captura_Geo_V1_4: model(s) not found
+    ch.interlis.ilirepository.IliManager.getConfig(IliManager.java:346)
+    ch.interlis.ilirepository.IliManager.getConfig(IliManager.java:282)
+    org.interlis2.validator.Validator.compileIli(Validator.java:851)
+    org.interlis2.validator.Validator.validate(Validator.java:396)
+    org.interlis2.validator.Validator.runValidation(Validator.java:85)
+    org.interlis2.validator.Main.main(Main.java:253)
+</TechDetails></IliVErrors.ErrorLog.Error>
+</IliVErrors.ErrorLog>
+</DATASECTION>
+</TRANSFER>
